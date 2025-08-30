@@ -9,6 +9,7 @@ import TodoList from './todoList';
 import Lottery from './lottery';
 import Ticket from './ticket';
 import { sum } from './getnumber';
+import Form from './Form';
 
 
 function App() {
@@ -31,7 +32,8 @@ let winCondition=(ticket)=>{
       {/* <Ticket ticket={[2,3,4]}/>
       <Ticket ticket={[4,3,4]}/>
       <Ticket ticket={[9,3,0,6,8]}/> */}
-      <Lottery n={3} winCondition={winCondition}/>
+      {/* <Lottery n={3} winCondition={winCondition}/> */}
+      <Form/>
     </div>
   )
 }
